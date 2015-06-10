@@ -1,5 +1,24 @@
 **Gabaritei Project Blog**
 
+**Date: 10/06/2015**
+
+**Descrição**
+
+*Modificações no banco de dados*: 
+
+* Problema de nomenclatura: acertar a tradução inglês->português. 
+* Problemática: resposta pertence a questão ou é uma entidade seprada?
+* Testes são só para interesse do aluno ou para avaliação.
+  * Feature adicional!
+* Definição de do problema
+
+*Diagram de classes*:
+
+* Discussão do campo *role* na classe User
+
+
+***
+
 **Date: 08/06/2015**
 
 **Descrição:**
