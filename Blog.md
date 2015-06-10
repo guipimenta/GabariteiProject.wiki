@@ -11,6 +11,8 @@
 * Testes são só para interesse do aluno ou para avaliação.
   * Feature adicional!
 * Definição de do problema
+* Subject passa a ser relacionado a sala e não mais ao professor
+* Modelo do banco de dados, responsável:
 
 *Diagram de classes*:
 
