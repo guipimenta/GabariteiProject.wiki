@@ -7,14 +7,14 @@
 *Modificações no banco de dados*: 
 
 * Problema de nomenclatura: acertar a tradução inglês->português. 
-* Problemática: resposta pertence a questão ou é uma entidade seprada?
+* Problemática: resposta pertence a questão ou é uma entidade separada?
 * Testes são só para interesse do aluno ou para avaliação.
   * Feature adicional!
-* Definição de do problema
+* Definição do problema
 * Subject passa a ser relacionado a sala e não mais ao professor
 * Modelo do banco de dados, responsável:
 
-*Diagram de classes*:
+*Diagrama de classes*:
 
 * Discussão do campo *role* na classe User
 
