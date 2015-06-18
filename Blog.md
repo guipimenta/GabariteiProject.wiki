@@ -1,5 +1,47 @@
 **Gabaritei Project Blog**
 
+
+**Date: 18/06/2015**
+
+**Descrição**
+
+*Discussão:* o processo de fazer os testes funcionarem foi complexo. Não tenho certeza se será possível fazer no Windows o mesmo procedimento para automatizar o deploy & test da aplicação.
+
+Resumidamente, acho que seria legal ser possível ter um procedimento automático de rodar o teste logo após o deploy da aplicação em ambiente de produção. Mas o Selenium tem algums entraves, como necessitar de um ambiente de X para renderizar o browser ( o modo headless também exige um cliente X, além de necessitar de uma aplicação Unix). 
+
+Em ambiente Windows, não tenho idéia de como fazer. Talvez usar um PowerShell, mas acho que isso seria fora do nosso escopo por enquanto. Concluíndo, temos os seguintes passos para rodar em ambiente Linux/Mac OS X:
+
+* Instalar as gems com um
+
+```
+$ bundle install
+```
+
+* Instalar o chrome driver (acho que com o Firefox não tem necessidade de instalar o driver, a confirmar). Basta baixar no site:
+
+```
+https://code.google.com/p/selenium/wiki/ChromeDriver
+``` 
+
+* Finalmente, devemos certificar que o ambiente de dev tem o banco de dados configurado:
+
+```
+$ rake db:create # no caso do MySql
+$ rake db:migrate
+```
+
+* Por último, podemos executar:
+
+```
+$ rake selenium:integrationtest
+```
+Que irá rodar o rake task pré configurado. Dessa forma, chegamos a uma solução boa. Será usada como ponto de partida para as próximas.
+
+Além disso, na reunião, foi dicutido que a Gaby irá criar um Design conceito para o site, o Leo continuará com o desenvolvimento do banco de dados. Eu continuarei a desenvolver o Angular, buscando uma arquitetura escalável e sustentável.
+
+
+***
+
 **Date: 10/06/2015**
 
 **Descrição**
