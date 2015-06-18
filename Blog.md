@@ -11,7 +11,7 @@ Resumidamente, acho que seria legal ser possível ter um procedimento automátic
 
 Em ambiente Windows, não tenho idéia de como fazer. Talvez usar um PowerShell, mas acho que isso seria fora do nosso escopo por enquanto. Concluíndo, temos os seguintes passos para rodar em ambiente Linux/Mac OS X:
 
-* Instalar as gems com um
+* Instalar as gems com um:
 
 ```
 $ bundle install
@@ -39,6 +39,15 @@ Que irá rodar o rake task pré configurado. Dessa forma, chegamos a uma soluç�
 
 Além disso, na reunião, foi dicutido que a Gaby irá criar um Design conceito para o site, o Leo continuará com o desenvolvimento do banco de dados. Eu continuarei a desenvolver o Angular, buscando uma arquitetura escalável e sustentável.
 
+Scrum Board Parcial:
+
+| Assignee  | Task | Milestone                   | Queue | In Progress  | Done |
+|-----------|------|-----------------------------|-------|--------------|------| 
+| Guilherme | Angular & Tests - Issues: #6 #8    |       | X |      |
+| Gaby      | Design Concepts & Class Diagrams - Issues: #8 #4       |       | X|      |
+| Leo       | Database Design - Issue: #5        |       | X |      |
+
+**Milestone:** Taskforce || **Due to:** 24/06/2015 || **Percentage**: 42% 
 
 ***
 
