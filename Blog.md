@@ -1,5 +1,34 @@
 **Gabaritei Project Blog**
 
+**Date: 25/06/2015**
+
+**Descrição**
+
+Principais tópicos abordados: 
+
+* Área dentro de uma disciplina ('Subject'): devemos ter a opção de área dentro de uma disciplina. Exemplo: Geometria Analítica, Algebra e Geometria Plana dentro de Matemárica.
+
+* Future work: um aluno poderá recomendar uma questão para outro aluno (dentro do sistema, sem e-mail)
+
+* Erros de digitação podem ser perigosos: exemplo: Algebra, ALgebra, algbra. 
+
+* Facilitar o cadastro de novos usuários: importar uma planilha, um documento de texto ou um csv de alunos.
+
+* Alternativas separadas do models de questão. Dessa forma combrimos questões não padronizadas, com mais de 5 alternativas, verdadeiro ou falso, etc
+
+* Coffescript: será a linguagem padrão usada no desenvolvimento de javascript
+
+* Muitos problemas relacionados a interface, principalmente na hora de visualizar longas listas. Exemplos: 
+  * https://moodle.org/demo/
+
+* A plataforma de teste foi validada por todos e está pronta para uso
+
+* Assuntos adicionais discutidos:
+
+  * Internacionalização
+  * Gabaritei on Windows
+
+***
 
 **Date: 18/06/2015**
 
