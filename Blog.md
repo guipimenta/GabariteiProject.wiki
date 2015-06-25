@@ -28,6 +28,16 @@ Principais tópicos abordados:
   * Internacionalização
   * Gabaritei on Windows
 
+Scrum Board Parcial:
+
+| Assignee  | Task | Milestone                   | Queue | In Progress  | Done |
+|-----------|------|-----------------------------|-------|--------------|------| 
+| Guilherme | Gaberitei on Windows               |       |       X       |      |
+| Gaby      | Design Concepts & Class Diagrams - Issues: #8 #4       |       | X |      |
+| Leo       | Database Design & internationalization - Issue: #5 #11        |       | X |      |
+
+**Milestone:** Taskforce || **Due to:** 30/06/2015 || **Percentage**: 71% 
+
 ***
 
 **Date: 18/06/2015**
