@@ -1,5 +1,10 @@
 **Gabaritei Project Blog**
 
+**Date: 01/07/2015**
+
+**Não tivemos reunião devido a problemas de horário e técnicos (internet). Reunião remarcada para semana que vem**
+
+***
 **Date: 25/06/2015**
 
 **Descrição**
