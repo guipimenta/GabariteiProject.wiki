@@ -16,7 +16,7 @@ Além disso, é possível integrar reporters, possibilitando gerar relatórios p
 
 *Web*: [Karma](http://karma-runner.github.io/0.12/index.html)
 
-b) **Jasmine**
+###b) Jasmine
 
 Framework para desenvolvimento de testes orientados a comportamento. É uma ferramenta que possibilita escrever testes de maneira simples, organizada. Note que é uma ferramenta javascript e não angular. Logo, pode ser utilizada para qualquer tipo de desenvolvimento javascript (como, por exemplo, aplicativos Node)
 
