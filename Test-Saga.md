@@ -6,6 +6,8 @@ Entre as diversas vantagens do Angular, temos o ponto principal que se refere a 
 
 Dessa forma, além de manter organizado o código (forçando o Design Pattern MVC no código javascript), temos a possibilidade de atingir um elevado coverage de testes javascript (podendo chegar a 100% em muitos casos).
 
+Um pequeno vídeo do Google Tech Talk, dos criadores do Karma: [Karma Tech Talk](https://www.youtube.com/watch?v=YG5DEzaQBIc)
+
 Para tanto, nós, a equipe de desenvolvimento, preparamos a configuração de algumas ferramentas importantes para os testes no lado javascript:
 
 ###a) Karma 
