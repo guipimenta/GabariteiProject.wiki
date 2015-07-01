@@ -1,6 +1,6 @@
-## Introdução à testes Angular
+# Introdução à testes Angular
 
-1. Introdução
+##1. Introdução
 
 Entre as diversas vantagens do Angular, temos o ponto principal que se refere a ambundância de ferramentas de testes disponíveis para o framework. 
 
@@ -8,7 +8,7 @@ Dessa forma, além de manter organizado o código (forçando o Design Pattern MV
 
 Para tanto, nós, a equipe de desenvolvimento, preparamos a configuração de algumas ferramentas importantes para os testes no lado javascript:
 
-a) **Karma** 
+###a) Karma 
 
 É um test runner, permitindo configurar pré-processadores dos arquivos a serem testados. Por exemplo, se nosso código está escrito em Coffee Script, podemos configurar um preprocessor para compilar os arquivos em javascript antes de executar os testes. Podemos transformar templates html em javascript. 
 
@@ -22,7 +22,7 @@ Framework para desenvolvimento de testes orientados a comportamento. É uma ferr
 
 *Web*: [Jasmine](http://jasmine.github.io/2.3/introduction.html)
 
-2. Getting to work
+##2. Getting to work
 
 Você já deve ter instalado o Node JS para rodar a aplicação: o projeto necessita do Bower para rodar o Angular, o Bower é uma aplicação NodeJS, logo, o ambiente Node deve estar instalado).
 
