@@ -2,6 +2,27 @@
 
 **Date: 01/07/2015**
 
+**Descrição**
+Principais tópicos levantados:
+* Leo avançou bastante no banco de dados e se falta apenas terminar a documentação;
+* Para finalizar a implementação, faltava apenas fazer um merge no branch master.
+* Gaby levantou os tópicos:
+** Problema de licença no caso de comprar um tema.
+** trocar o nome para algo internacional
+** logo separado do nome (uma imagem ao invés de qualquer variação das letras do nome atual "Gabaritei"
+** quais fontes utilizar
+* Foi constatado que o atual projeto funciona bem em Windows, ambiente:
+ ** Windows 7 x64
+ ** Ruby instalado via Ruby Installer, versão 2.1.6 x64 (http://rubyinstaller.org/downloads/)
+ ** Rails instalado via 'gem install rails'
+ ** Node.js 0.12.7 via https://nodejs.org/download/
+ ** Uso recomendado (não necessário): http://sourceforge.net/projects/conemu/
+ ** Selenium não testado (vai dar trabalho)
+* Guilherme comprometido em continuar implementado o CRUD subjects full angular.
+
+***
+**Date: 01/07/2015**
+
 **Não tivemos reunião devido a problemas de horário e técnicos (internet). Reunião remarcada para semana que vem**
 
 ***
