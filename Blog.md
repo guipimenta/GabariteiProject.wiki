@@ -1,5 +1,16 @@
 **Gabaritei Project Blog**
 
+**Date: 15/07/2015**
+
+**Descrição**
+Leo fez uma apresentação da situação do nosso banco de dados.
+Alguns tópicos foram discutidos:
+* Como gerenciar permissões a nível granular
+Ficamos de terminar as implementações pendentes para a próxima semana:
+* Guilherme: terminar a implementação CRUD disciplinas em angular, criando uma base para os demais CRUD's + testes
+* Leo: como importar um conjunto de alunos para cadastro, documento base: [Moodle](https://docs.moodle.org/29/en/Upload_users)
+
+***
 **Date: 01/07/2015**
 
 **Descrição**
