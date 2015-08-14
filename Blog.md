@@ -1,5 +1,20 @@
 **Gabaritei Project Blog**
 
+**Date: 13/08/2015**
+
+**Descrição**
+Tivemos algumas semanas de dificuldades em avançar no projeto por questões pessoais, mas mesmo assim conseguimos realizar:
+
+* Discussão sobre design (telas, logo)
+    ** ainda em andamento
+* Esclarecimento de questões relativas ao modelo de dados
+    ** Precisamos terminar a documentação e testes
+* Data import: import de CSV e Excel
+    ** Ainda a ser aprimorado, e testado
+* Refactoração do código Angular - adoção de um styleguide
+* Geração de documentação server-side e client-side: Yard e ngdocs respectivamente
+
+***
 **Date: 15/07/2015**
 
 **Descrição**
